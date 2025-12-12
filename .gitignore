@@ -1,0 +1,19 @@
+# IDE
+.idea/
+*.iml
+*.iws
+
+# Build
+target/
+build/
+*/target/
+*/build/
+
+# Maven
+.mvn/
+mvnw*
+!mvnw.cmd
+
+# System
+.DS_Store
+Thumbs.db
